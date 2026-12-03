@@ -3,114 +3,52 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f5ef">
-  <meta name="description" content="Friendly, one-to-one tutoring to help learners build confidence, understand tricky topics, and feel ready for what's next.">
-  <title>Noah's Amazing Tutoring Help | Learn with confidence</title>
+  <meta name="theme-color" content="#101114">
+  <meta name="description" content="Noah's Tutoring Hub: approachable math lessons, study tools, and practice to help you learn one step at a time.">
+  <meta property="og:title" content="Noah's Tutoring Hub | Math made clearer">
+  <meta property="og:description" content="Explore friendly math lessons, practice problems, and study tools built for curious learners.">
+  <title>Noah's Tutoring Hub | Math made clearer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="#top" aria-label="Noah's Amazing Tutoring Help home">
-        <span class="brand-mark" aria-hidden="true">N<span>.</span></span>
-        <span class="brand-name">Noah's Amazing<br><strong>Tutoring Help</strong></span>
-      </a>
-      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span></button>
-      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#support">How I can help</a>
-        <a href="#faq">FAQ</a>
-        <a class="nav-cta" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
-      </nav>
-    </div>
+  <a class="skip-link" href="#lessons">Skip to lessons</a>
+  <div class="ambient ambient-one" aria-hidden="true"></div><div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Noah's Tutoring Hub home"><span class="brand-icon">N<span>.</span></span><span class="brand-copy">NOAH'S <b>TUTORING HUB</b></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="#lessons">Lessons</a><a class="nav-link" href="#study-tools">Study tools</a><a class="nav-link" href="#about">About</a>
+      <button class="settings-button" id="settings-open" type="button"><span aria-hidden="true">⚙</span> Settings</button>
+    </nav>
+    <button class="mobile-menu" id="mobile-menu" aria-label="Open navigation" aria-expanded="false">☰</button>
   </header>
 
-  <main id="main">
-    <section class="hero section" id="top">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-dot"></span> A little help can go a long way</div>
-          <h1>Big ideas.<br><em>Brighter</em> confidence.</h1>
-          <p class="hero-lede">Friendly tutoring that meets you where you are—and helps you feel good about where you're going.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#contact">Let’s make a plan <span aria-hidden="true">→</span></a>
-            <a class="text-link" href="#support">See how it works <span aria-hidden="true">↓</span></a>
-          </div>
-          <div class="hero-note"><span class="note-icon" aria-hidden="true">✳</span><span>Patient, personal support<br><strong>one step at a time</strong></span></div>
-        </div>
-        <div class="hero-art" aria-label="Illustration of books, a pencil, and a light bulb" role="img">
-          <div class="art-sun"></div>
-          <div class="art-doodle doodle-one">✳</div><div class="art-doodle doodle-two">✦</div>
-          <div class="art-card card-back"><span>YOU'VE GOT THIS</span><div class="card-lines"><i></i><i></i><i></i></div></div>
-          <div class="book book-bottom"></div><div class="book book-middle"></div><div class="book book-top"><span>keep<br>learning</span></div>
-          <div class="pencil"><span></span></div>
-          <div class="art-caption"><span class="caption-star">✦</span><span>Curiosity looks<br>good on you.</span></div>
-        </div>
-      </div>
-      <div class="hero-bottom container"><span>LEARN AT YOUR OWN PACE</span><span class="hero-bottom-line"></span><span>GROW AT YOUR OWN PACE</span></div>
+  <main id="home">
+    <section class="hero shell">
+      <div class="hero-copy"><p class="eyebrow"><span class="pulse"></span> YOUR STUDY SPACE, YOUR PACE</p><h1>Math can make<br> sense. <span>Let’s find out.</span></h1><p class="hero-text">Clear explanations, useful practice, and a little encouragement for whatever you're learning next.</p><a class="hero-button" href="#lessons">Explore lessons <span aria-hidden="true">↓</span></a><div class="hero-meta"><span class="mini-stars" aria-hidden="true">✦ ✧ ✦</span> START WITH A QUESTION. LEAVE WITH A PLAN.</div></div>
+      <div class="hero-visual" aria-label="Decorative orbiting math symbols" role="img"><div class="visual-grid"></div><div class="orbit orbit-outer"></div><div class="orbit orbit-inner"></div><div class="orbit-core"><span>∑</span><small>LET'S LEARN</small></div><span class="math-float math-one">π</span><span class="math-float math-two">x²</span><span class="math-float math-three">÷</span><span class="math-float math-four">√</span><span class="spark spark-a">✦</span><span class="spark spark-b">✳</span><span class="visual-caption">Curiosity is a<br>great place to start.</span></div>
     </section>
 
-    <section class="intro section" id="about">
-      <div class="container intro-grid">
-        <p class="section-label">A FRIENDLY PLACE TO START</p>
-        <div><h2>Learning isn’t always easy.<br><span>That’s where we start.</span></h2>
-          <p class="intro-text">When a lesson feels confusing or schoolwork starts to pile up, a little extra support can make a real difference. Tutoring is a chance to slow things down, ask questions, and find an approach that makes sense to you.</p>
-          <a class="underlined-link" href="#contact">Tell me what you're working on <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="intro-stamp" aria-hidden="true"><span>LEARN<br>GROW<br>REPEAT</span><i>✳</i></div>
-      </div>
+    <section class="lesson-section shell" id="lessons">
+      <div class="section-top"><div><p class="eyebrow">THE LEARNING LIBRARY</p><h2>Pick a place to <span>begin.</span></h2></div><p class="section-note">Small lessons. Clear steps.<br>Progress you can feel.</p></div>
+      <div class="library-toolbar"><label class="search-wrap"><span aria-hidden="true">⌕</span><input id="lesson-search" type="search" placeholder="Search topics and lessons…" aria-label="Search lessons"></label><div class="filter-group" role="group" aria-label="Filter lessons"><button class="filter-chip selected" data-filter="all">All topics</button><button class="filter-chip" data-filter="Algebra">Algebra</button><button class="filter-chip" data-filter="Calculus">Calculus</button><button class="filter-chip" data-filter="Study skills">Study skills</button></div><label class="sort-wrap"><span class="sr-only">Sort lessons</span><select id="lesson-sort"><option value="featured">Featured</option><option value="az">A to Z</option><option value="za">Z to A</option></select></label></div>
+      <p class="result-count" id="result-count" aria-live="polite"></p>
+      <div class="lesson-grid" id="lesson-grid"></div>
+      <div class="empty-state" id="empty-state" hidden><span>∅</span><h3>No lessons found</h3><p>Try a different search or topic.</p></div>
     </section>
 
-    <section class="support section" id="support">
-      <div class="container">
-        <div class="section-heading"><div><p class="section-label">HOW I CAN HELP</p><h2>Support for your<br><span>next small win.</span></h2></div><p class="heading-aside">Every learner is different. We’ll focus on what you need, take it at a comfortable pace, and celebrate progress along the way.</p></div>
-        <div class="support-grid">
-          <article class="support-card"><div class="card-icon icon-peach" aria-hidden="true">＋</div><p class="card-number">01 / UNDERSTAND</p><h3>Untangle tricky topics</h3><p>Break challenging ideas into smaller, clearer steps—and make time for all your questions.</p><span class="card-scribble" aria-hidden="true">〰</span></article>
-          <article class="support-card"><div class="card-icon icon-lilac" aria-hidden="true">✎</div><p class="card-number">02 / PRACTICE</p><h3>Build skills that stick</h3><p>Practice together, learn from mistakes, and find useful ways to remember what you learn.</p><span class="card-scribble" aria-hidden="true">✳</span></article>
-          <article class="support-card"><div class="card-icon icon-green" aria-hidden="true">↗</div><p class="card-number">03 / FEEL READY</p><h3>Get organized and prepared</h3><p>Make a manageable plan for homework, studying, or getting ready for a big assignment.</p><span class="card-scribble" aria-hidden="true">⌁</span></article>
-        </div>
-        <p class="subjects-note"><span aria-hidden="true">✦</span> Have a specific subject or goal in mind? <a href="#contact">Let's talk about it.</a></p>
-      </div>
-    </section>
+    <section class="study-section" id="study-tools"><div class="shell study-inner"><div><p class="eyebrow">A FEW GOOD STUDY HABITS</p><h2>Make room for<br><span>the “aha!” moment.</span></h2><p class="study-desc">Learning isn't a race. Try one of these small routines when you sit down to study.</p></div><div class="tips-grid"><article class="tip-card"><span class="tip-icon">01</span><h3>Start with one question</h3><p>Write down the one thing you want to understand by the end of your study session.</p></article><article class="tip-card"><span class="tip-icon">02</span><h3>Show every step</h3><p>Put your thinking on paper. It's easier to spot what makes sense and where to pause.</p></article><article class="tip-card"><span class="tip-icon">03</span><h3>Take a short reset</h3><p>After a focused stretch, stand up, get some water, and give your brain a breather.</p></article></div></div></section>
 
-    <section class="approach section">
-      <div class="container approach-grid">
-        <div class="approach-illustration" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="approach-center">one<br><em>step</em><br>at a time</div><span class="orbit-star star-a">✳</span><span class="orbit-star star-b">✦</span><span class="orbit-dot dot-a"></span><span class="orbit-dot dot-b"></span></div>
-        <div class="approach-copy"><p class="section-label">NO PRESSURE. JUST PROGRESS.</p><h2>A good session<br>starts with <span>you.</span></h2><p>First, we’ll talk about what feels easy, what feels tough, and what you want to work toward. Then we’ll take it from there—with patience, encouragement, and a plan that fits.</p><a class="button button-light" href="#contact">Start a conversation <span aria-hidden="true">→</span></a></div>
-      </div>
-    </section>
-
-    <section class="faq section" id="faq">
-      <div class="container faq-grid">
-        <div><p class="section-label">GOOD QUESTIONS</p><h2>Wondering<br>about <span>tutoring?</span></h2><p class="faq-intro">Here are a few helpful things to know. Still curious? Send a note below.</p></div>
-        <div class="faq-list">
-          <details><summary>What can we work on?<span class="faq-plus" aria-hidden="true">+</span></summary><p>That depends on what you need. We can talk through a subject, homework, study habits, or a specific learning goal and see if it’s a good fit.</p></details>
-          <details><summary>How does a first session work?<span class="faq-plus" aria-hidden="true">+</span></summary><p>We’ll start by getting to know your goals and what you’re finding challenging. From there, we can choose a comfortable place to begin.</p></details>
-          <details><summary>Do I need to prepare anything?<span class="faq-plus" aria-hidden="true">+</span></summary><p>No special preparation is needed. If you have a worksheet, assignment, or topic you’d like help with, you’re welcome to bring it along.</p></details>
-          <details><summary>How do I get started?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Use the contact form below to share a little about what you’re looking for. We can take it from there.</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact section" id="contact">
-      <div class="container contact-grid">
-        <div class="contact-copy"><p class="section-label">YOUR NEXT STEP</p><h2>Let’s figure<br>it out <span>together.</span></h2><p>Tell me a little about what you’d like help with. No pressure—just a friendly first conversation.</p><div class="contact-doodle" aria-hidden="true">✳ <span>hello!</span></div></div>
-        <form class="contact-form" id="contact-form">
-          <label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="What should I call you?" required>
-          <label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
-          <label for="message">What would you like help with?</label><textarea id="message" name="message" rows="4" placeholder="A subject, a goal, or anything you'd like to share…" required></textarea>
-          <button class="button button-primary form-submit" type="submit">Send a note <span aria-hidden="true">↗</span></button>
-          <p class="form-hint" id="form-hint">This opens your email app so you can review and send your message.</p>
-        </form>
-      </div>
-    </section>
+    <section class="about-section shell" id="about"><div class="about-mark" aria-hidden="true">N<span>.</span></div><div><p class="eyebrow">A NOTE FROM NOAH</p><h2>Questions are always <span>welcome.</span></h2><p>This is a friendly corner of the internet for learners who want math to feel a little less intimidating. Browse at your own pace, practice what you're working on, and remember: getting stuck is part of figuring it out.</p></div><a class="back-top" href="#home">Back to top ↑</a></section>
   </main>
 
-  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">N<span>.</span></span><span class="brand-name">Noah's Amazing<br><strong>Tutoring Help</strong></span></a><p>Keep going. You're learning more than you think. <span aria-hidden="true">✳</span></p><a class="back-top" href="#top">Back to top ↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> Noah's Amazing Tutoring Help</span><span>Made for curious minds.</span></div></footer>
+  <footer class="footer"><div class="shell footer-inner"><a class="brand" href="#home"><span class="brand-icon">N<span>.</span></span><span class="brand-copy">NOAH'S <b>TUTORING HUB</b></span></a><p>Keep asking. Keep learning. <span>✦</span></p><span class="copyright">© <span id="year"></span> Noah's Tutoring Hub</span></div></footer>
+
+  <dialog class="lesson-dialog" id="lesson-dialog" aria-labelledby="dialog-title"><button class="dialog-close" id="dialog-close" aria-label="Close lesson">×</button><p class="eyebrow" id="dialog-category"></p><h2 id="dialog-title"></h2><div class="dialog-body" id="dialog-body"></div><div class="practice-box"><p class="practice-label">QUICK CHECK</p><p id="practice-question"></p><div id="practice-options" class="practice-options"></div><p class="practice-feedback" id="practice-feedback" aria-live="polite"></p></div><button class="hero-button dialog-done" id="dialog-done">Got it <span aria-hidden="true">✓</span></button></dialog>
+
+  <dialog class="settings-dialog" id="settings-dialog" aria-labelledby="settings-title"><button class="dialog-close" id="settings-close" aria-label="Close settings">×</button><p class="eyebrow">MAKE IT YOURS</p><h2 id="settings-title">Settings</h2><label class="setting-row"><span><b>Accent color</b><small>Choose the highlight color</small></span><select id="theme-select"><option value="orange">Tutoring orange</option><option value="blue">Focus blue</option><option value="green">Fresh green</option><option value="purple">Study purple</option></select></label><label class="setting-row"><span><b>Reduce motion</b><small>Turn off ambient animations</small></span><input type="checkbox" id="motion-toggle"></label><p class="settings-note">Your choices are saved in this browser.</p></dialog>
 </body>
 </html>
